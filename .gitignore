@@ -1,0 +1,4 @@
+node_modules
+.env
+agent-sessions  
+.session-collector-bin
